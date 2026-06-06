@@ -398,7 +398,7 @@ export default function AdminPortal({
                 type="password"
                 id="admin-password-input"
                 name="admin-password"
-                placeholder="Bri@..."
+                placeholder="Enter password"
                 value={password}
                 onChange={e => {
                   setPassword(e.target.value);

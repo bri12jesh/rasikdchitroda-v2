@@ -790,7 +790,7 @@ export default function App() {
                     {/* Mail element */}
                     <div className="flex items-center space-x-3 text-xs text-stone-700">
                       <Mail size={14} className="text-[#A67C52]" />
-                      <span>info@rasikdchitroda.com</span>
+                      <span>office.rasikdchitroda@gmail.com</span>
                     </div>
 
                     {/* Phone element */}
@@ -801,13 +801,13 @@ export default function App() {
                   </div>
                 </div>
 
-                <div className="bg-amber-50/50 border border-amber-200 rounded p-6 text-xs text-[#1A1A1A] space-y-2">
+                {/* <div className="bg-amber-50/50 border border-amber-200 rounded p-6 text-xs text-[#1A1A1A] space-y-2">
                   <h5 className="font-bold uppercase tracking-wider text-[#A67C52]">Call directly for urgent tenders:</h5>
                   <p className="leading-relaxed">
                     Our managing director, Brijesh Chitroda, validates state procurement schedules and private tender allocations within 24 working hours.
                   </p>
                   <p className="font-medium inline-block underline pt-1">+91 96386 16995</p>
-                </div>
+                </div> */}
 
               </div>
 
@@ -884,7 +884,7 @@ export default function App() {
               </p>
               <p className="flex items-center">
                 <Mail size={14} className="text-[#A67C52] mr-2 shrink-0" />
-                <span>info@rasikdchitroda.com</span>
+                <span>office.rasikdchitroda@gmail.com</span>
               </p>
               <p className="flex items-center">
                 <Phone size={14} className="text-[#A67C52] mr-2 shrink-0" />
